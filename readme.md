@@ -28,7 +28,7 @@ Copyright &copy; My Name.
 ! * [EMail](#)
 ! * [Fediverse](#)
 ! * [GitHub](#)
-! * [Elsewwhere](#)
+! * [Elsewhere](#)
 ```
 
 Table of contents inside a navigation element: 

@@ -1,0 +1,15 @@
+/* ExtraNavigation extension, https://github.com/schulle4u/yellow-extranavigation */
+
+.extranavigation[data-extranavigation-style="horizontal"] {
+    display: block;
+    padding: 0;
+    margin: 0;
+}
+ .extranavigation[data-extranavigation-style="horizontal"] ul {
+    margin: 0 -0.5em;
+    padding: 0;
+    list-style: none;
+}
+.extranavigation[data-extranavigation-style="horizontal"] li {
+    display: inline;
+}

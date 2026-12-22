@@ -14,15 +14,15 @@ Der Hauptzweck dieser Erweiterung besteht darin, die Barrierefreiheit zu verbess
 
 ## Beispiele
 
-Beispiel `content/shared/footer.md` mit horizontaler Navigationsleiste: 
+Beispiel `content/shared/page-footer-default.md` mit horizontaler Navigationsleiste: 
 
 ```
 ---
-Title: Footer
+Title: Page footer
 Status: shared
 Extranavigation: horizontal
 ---
-Copyright &copy; Mein Name. 
+Copyright © Yellow
 
 ! {.extranavigation #untere}
 ! * [EMail](#)

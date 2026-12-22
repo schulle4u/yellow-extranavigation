@@ -14,15 +14,15 @@ The main purpose of this extension is to improve accessibility. It can be used t
 
 ## Examples
 
-Example `content/shared/footer.md` with horizontal navigation bar: 
+Example `content/shared/page-footer-default.md` with horizontal navigation bar: 
 
 ```
 ---
-Title: Footer
+Title: Page footer
 Status: shared
 Extranavigation: horizontal
 ---
-Copyright &copy; My Name. 
+Copyright © Yellow
 
 ! {.extranavigation #footer}
 ! * [EMail](#)

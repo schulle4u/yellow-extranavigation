@@ -2,6 +2,8 @@
 
 Create additional navigation elements. Extension for Yellow. Developed by Steffen Schultz.
 
+<p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
+
 ## How to install an extension
 
 [Download ZIP file](https://github.com/schulle4u/yellow-extranavigation/archive/refs/heads/main.zip) and copy it into your `system/extensions` folder. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
